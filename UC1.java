@@ -5,5 +5,4 @@ public class UC1 {
         System.out.println("hello world");
 
     }
-
 }
